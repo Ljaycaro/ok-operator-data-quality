@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+# Never commit data (contains names and addresses of individuals)
+data/
+*.db

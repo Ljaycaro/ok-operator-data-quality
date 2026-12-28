@@ -1,0 +1,13 @@
+step,column,rows_changed,rows_blanked
+"trim, collapse spaces, upper case",Company_Name,111,0
+"trim, collapse spaces, upper case",Contact_Name,7002,0
+"trim, collapse spaces, upper case",Office_Street,523,0
+"trim, collapse spaces, upper case",Alt_Street,436,0
+"trim, collapse spaces, upper case",Office_City,386,0
+"trim, collapse spaces, upper case",Alt_City,333,0
+validate state code,Office_State,0,0
+keep 5-digit ZIP,Office_Zip,5579,27
+validate state code,Alt_State,0,0
+keep 5-digit ZIP,Alt_Zip,6413,25
+standardize,Operator_Phone,13229,102
+standardize,POBox,3042,101
